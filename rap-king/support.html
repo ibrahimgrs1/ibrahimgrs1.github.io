@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rap King — Support / Destek</title>
+  <style>
+    :root { --bg: #120b24; --card: #1d1238; --gold: #f5c842; --text: #f3effc; --muted: #b8aed0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { text-align: center; margin-bottom: 28px; }
+    h1 { color: var(--gold); margin: 0 0 8px; font-size: 2rem; letter-spacing: 0.5px; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .tabs { display: flex; justify-content: center; gap: 12px; margin: 20px 0 28px; }
+    .tabs button { background: var(--card); color: var(--text); border: 1px solid #48327a; border-radius: 999px; padding: 8px 22px; font-weight: 700; cursor: pointer; }
+    .tabs button.active { background: var(--gold); color: #1a0d2e; border-color: var(--gold); }
+    .card { background: var(--card); border: 1px solid #3c2868; border-radius: 18px; padding: 28px; }
+    h2 { color: var(--gold); font-size: 1.18rem; margin-top: 24px; }
+    h2:first-child { margin-top: 0; }
+    a { color: #8ac6ff; }
+    .btn { display: inline-block; margin-top: 12px; background: var(--gold); color: #1a0d2e; text-decoration: none; font-weight: 700; padding: 10px 20px; border-radius: 999px; }
+    .hidden { display: none; }
+    footer { text-align: center; margin-top: 28px; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>RAP KING</h1>
+      <div class="meta">Player Support · Oyuncu Desteği · <code>com.rapking.idle</code></div>
+      <div class="tabs">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </header>
+
+    <section id="sec-en" class="card">
+      <h2>Need Help?</h2>
+      <p>Thank you for playing <strong>Rap King</strong>! If you encounter any issue, bug, audio problem, or have a question about your in-app purchases, please email us and we will respond as soon as possible.</p>
+      <p><a class="btn" href="mailto:ibrahimcinkay10@hotmail.com?subject=Rap%20King%20Support">Email Support: ibrahimcinkay10@hotmail.com</a></p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>How do I restore my No-Ads or VIP Pass purchase?</strong><br />
+      Open the in-game <em>Shop</em> panel, scroll to the bottom of the <em>Gold &amp; VIP</em> tab, and tap <strong>Restore Purchases</strong> while signed in with the same Apple Account or Google Play account.</p>
+
+      <p><strong>How do I manage my privacy and ad consent settings?</strong><br />
+      Open in-game <em>Settings &gt; Privacy Policy</em> or manage tracking permissions in iOS <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>.</p>
+
+      <p><strong>Privacy Policy</strong><br />
+      Read our full <a href="./privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <section id="sec-tr" class="card hidden">
+      <h2>Yardıma mı İhtiyacınız Var?</h2>
+      <p><strong>Rap King</strong> oynadığınız için teşekkürler! Oyun içi bir hata, ses sorunu veya uygulama içi satın alımlarla ilgili herhangi bir sorunuz olursa bize e-posta gönderebilirsiniz; en kısa sürede dönüş yapacağız.</p>
+      <p><a class="btn" href="mailto:ibrahimcinkay10@hotmail.com?subject=Rap%20King%20Destek">Destek E-postası: ibrahimcinkay10@hotmail.com</a></p>
+
+      <h2>Sıkça Sorulan Sorular</h2>
+      <p><strong>Reklamsız Oyun Keyfi veya VIP Pass satın alımımı nasıl geri yüklerim?</strong><br />
+      Oyun içi <em>Mağaza</em> panelinde <em>Altın &amp; VIP</em> sekmesinin en altına inip aynı Apple Hesabı veya Google Play hesabıyla oturum açmış durumdayken <strong>Satın Alımları Geri Yükle</strong> butonuna dokunun.</p>
+
+      <p><strong>Gizlilik ve reklam tercihlerimi nasıl yönetirim?</strong><br />
+      Oyun içi <em>Ayarlar &gt; Gizlilik Politikası</em> bölümünden veya iOS <em>Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip</em> menüsünden tercihlerinizi dilediğiniz zaman güncelleyebilirsiniz.</p>
+
+      <p><strong>Gizlilik Politikası</strong><br />
+      Tüm ayrıntılar için <a href="./privacy-policy.html">Gizlilik Politikası</a> sayfamızı inceleyebilirsiniz.</p>
+    </section>
+
+    <footer>&copy; 2026 Mustafa Çinğay · Rap King</footer>
+  </div>
+  <script>
+    function setLang(l) {
+      document.getElementById('sec-en').classList.toggle('hidden', l !== 'en');
+      document.getElementById('sec-tr').classList.toggle('hidden', l !== 'tr');
+      document.getElementById('btn-en').classList.toggle('active', l === 'en');
+      document.getElementById('btn-tr').classList.toggle('active', l === 'tr');
+    }
+  </script>
+</body>
+</html>
